@@ -1,1 +1,1 @@
-Welcome to the Flash wiki!
+Welcome to the flash-frontend wiki!
